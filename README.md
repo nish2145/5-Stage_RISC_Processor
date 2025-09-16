@@ -66,4 +66,5 @@ The instruction execution are in the following order:
 4. MEM: Memory Access / Branch Completion
 5. WB: Register Write-back
 # ▫️Pipelined Datapath
-<img width="879" height="520" alt="image" src="https://github.com/user-attachments/assets/0e981062-c761-4ecf-b902-dbccab2e4249" />
+<img width="863" height="414" alt="image" src="https://github.com/user-attachments/assets/504de542-3782-41a5-ac42-6195ae382cd5" />
+
